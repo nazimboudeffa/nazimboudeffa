@@ -2,7 +2,7 @@ Hi ! 👋
 
 Welcome to my little space of virtual creativity
 
-I mostly make my projects open source but if you are looking to contribute please go to [GitHub.com/SaaSandCO](https://github.com/saasandco)
+90% of my projects are open source
 
 I vibecode mostly with OpenCode's Big Pickle or GitHub Copilot when I have tokens
 
