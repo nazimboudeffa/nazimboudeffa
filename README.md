@@ -23,7 +23,7 @@ VPS1, DokPloy
 - 📕 https://manuels-anciens.com algerian studies manuals now made with shiny techs
 - [forum.dzair.co](https://forum.dzair.co) is on this server
 - [laconfreriedude.fr](https://laconfreriedude.fr) Asso de Jeux de Société
-- [roll6.net](https://roll6.net) a concept following pokémon and digimon but Creative Common
+- [roll6.net](https://roll6.net) lancer une table de JdR ou JdS
 - [roanne.info](https://roanne.info) for local business in the town of Roanne
 - [bledmusic.com](https://bledmusic.com) nostalgia about the show
 - [cloudiste.fr](https://cloudiste.Fr) Autonomous Cloud Gaming
