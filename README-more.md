@@ -26,4 +26,4 @@ I try to write books and my books are totally free, the idea is one book one sof
 
 If I don't write I keep my notes on Notion, so, you can ask me the link
 
-![](git-wrapped-nazimboudeffa.png)
+Check this https://git-wrapped.com/profiles/nazimboudeffa?theme=2
