@@ -6,7 +6,17 @@ Welcome to my little space of virtual creativity
 
 I vibecode mostly with OpenCode's Big Pickle or GitHub Copilot when I have tokens
 
-PLEASE :point_right: [DONATE](https://github.com/nazimboudeffa/nazimboudeffa/blob/main/README-more.md)
+## Personal projects, donations only
+
+These are personal projects, built to tinker, learn and share. I do not sell anything and I do not offer paid services.
+
+If you would like to support this work, I only accept donations, as free support, with no commercial consideration in return.
+
+Full text, in French and English: [codewithadu.de/#soutien](https://codewithadu.de/#soutien)
+
+Donation links: [DONATE](https://github.com/nazimboudeffa/nazimboudeffa/blob/main/README-more.md)
+
+> Projets personnels, pour bricoler, apprendre et partager. Aucune vente, aucune prestation payante : je n'accepte que les dons, en soutien libre et sans contrepartie commerciale. Texte complet : [codewithadu.de/#soutien](https://codewithadu.de/#soutien)
 
 We are the owners of :
 - [dzair.co](https://dzair.co) for Algeria
