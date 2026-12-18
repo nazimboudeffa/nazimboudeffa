@@ -24,8 +24,10 @@ We are the owners of :
 
 So don't hésitate to contact us if you want a subdomain, it's where we deploy your landing page
 
-We need your contributions on those projects:
+We need contributiors on those projects:
 --
+
+You can add your donation links and go ahead with the passion of coding
 
 - https://github.com/nazimboudeffa/social140
 - https://github.com/nazimboudeffa/neofreelance
