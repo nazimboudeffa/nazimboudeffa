@@ -52,6 +52,7 @@ VPS2, DOKPLOY
 - ✨ https://cabashub.com cabas business
 - [cloudiste.fr](https://cloudiste.fr) some infos about the cloud
 - 🎮 https://gfn.cloudiste.fr cloud gaming on GeForceNOW
+- social140.com
 
 VPS3, DOKPLOY (will be happy to host your landing page)
 
