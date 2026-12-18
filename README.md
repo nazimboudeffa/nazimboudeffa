@@ -24,7 +24,7 @@ We are the owners of :
 
 So don't hésitate to contact us if you want a subdomain, it's where we deploy your landing page
 
-We need contributiors on those projects:
+Want to contribute?
 --
 
 You can add your donation links and go ahead with the passion of coding, but please don't touch the other projects or come discuss with us on Discord, the link is available on my tipeee
