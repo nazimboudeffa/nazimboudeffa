@@ -26,9 +26,9 @@ So don't hésitate to contact us if you want a subdomain, it's where we deploy y
 
 We need your contributions on those projects:
 
-- social140
-- neofreelance
-- cloudiste-pad
+- https://github.com/nazimboudeffa/social140
+- https://github.com/nazimboudeffa/neofreelance
+- https://github.com/nazimboudeffa/cloudiste-pad
 - dzair-co
 - https://github.com/nazimboudeffa/playnova
 
