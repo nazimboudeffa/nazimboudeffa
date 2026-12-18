@@ -29,7 +29,7 @@ We need your contributions on those projects:
 - https://github.com/nazimboudeffa/social140
 - https://github.com/nazimboudeffa/neofreelance
 - https://github.com/nazimboudeffa/cloudiste-pad
-- dzair-co
+- https://github.com/nazimboudeffa/dzair-co
 - https://github.com/nazimboudeffa/playnova
 
 Here are the sites and apps that we also work on:
