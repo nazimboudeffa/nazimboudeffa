@@ -27,7 +27,7 @@ So don't hésitate to contact us if you want a subdomain, it's where we deploy y
 We need contributiors on those projects:
 --
 
-You can add your donation links and go ahead with the passion of coding
+You can add your donation links and go ahead with the passion of coding, but please don't touthc the other projects or come discuss with us on Discord
 
 - https://github.com/nazimboudeffa/social140
 - https://github.com/nazimboudeffa/neofreelance
