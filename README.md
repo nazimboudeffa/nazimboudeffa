@@ -24,7 +24,13 @@ We are the owners of :
 
 So don't hésitate to contact us if you want a subdomain, it's where we deploy your landing page
 
-Here are the sites and apps that we work on:
+We need your contributions on those projects:
+
+- social140
+- neofreelance
+- cloudiste-pad
+
+Here are the sites and apps that we also work on:
 --
 VPS1, DokPloy
 
