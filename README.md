@@ -30,6 +30,7 @@ We need your contributions on those projects:
 - neofreelance
 - cloudiste-pad
 - dzair-co
+- https://github.com/nazimboudeffa/playnova
 
 Here are the sites and apps that we also work on:
 --
