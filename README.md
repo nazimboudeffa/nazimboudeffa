@@ -34,6 +34,7 @@ You can add your donation links and go ahead with the passion of coding, but ple
 - https://github.com/nazimboudeffa/roll6 développé avec une association
 - https://github.com/nazimboudeffa/neofreelance
 - https://github.com/nazimboudeffa/cabasbusiness
+- https://github.com/nazimboudeffa/cloudiste-static
 - https://github.com/nazimboudeffa/cloudiste-pad
 - https://github.com/nazimboudeffa/dzair-co
 - https://github.com/nazimboudeffa/playnova
